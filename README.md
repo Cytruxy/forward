@@ -6,7 +6,7 @@ A calm town builder for Windows. Eight people light a fire on an island in the B
 
 ## Download and start
 
-1. **[Download Forward-Windows.zip](https://github.com/Cytruxy/forward/raw/main/download/Forward-Windows.zip)** (about 290 MB).
+1. **[Download Forward-Windows.zip](https://github.com/Cytruxy/forward/raw/main/download/Forward-Windows.zip)** (version 0.11.1, about 290 MB).
 2. Right-click the zip and choose **Extract All**. Don't start the game from inside the zip.
 3. Open the `Forward` folder and double-click `Forward.exe`. Keep all the files together in that folder.
 4. Windows may say that it protected your PC, because the game isn't signed. Choose **More info**, then **Run anyway**.
@@ -46,4 +46,4 @@ Your towns are saved in `%APPDATA%\Godot\app_userdata\Forward`. A town from a sh
 
 ![A steam train in the woods](pictures/train.jpg)
 
-Forward is made with the Godot Engine. Licenses of the parts it uses are in [THIRD-PARTY.md](THIRD-PARTY.md).
+Forward is made with the Godot Engine. Licenses of the parts it uses are in [THIRD-PARTY.md](THIRD-PARTY.md) and in `LICENSES.txt` inside the download.
